@@ -54,19 +54,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Luxury Fashion Site",
           price: "Featured",
-          imageSrc: "http://img.b2bpic.net/free-psd/luxury-men-s-fashion-landing-page_23-2150827174.jpg",
+          imageSrc: "http://img.b2bpic.net/free-psd/luxury-men-s-fashion-landing-page_23-2150827174.jpg?_wi=2",
         },
         {
           id: "p2",
           name: "Architectural Design",
           price: "Featured",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-desk-dark-concept-with-copy-space_23-2148459511.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-desk-dark-concept-with-copy-space_23-2148459511.jpg?_wi=2",
         },
         {
           id: "p3",
           name: "Tech Luxury SaaS",
           price: "Featured",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736744.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736744.jpg?_wi=2",
         },
         {
           id: "p4",
