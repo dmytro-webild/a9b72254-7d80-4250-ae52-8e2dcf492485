@@ -109,7 +109,7 @@ export default function LandingPage() {
           title: "Projects Delivered",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-businessman-dark-background_613910-15034.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-businessman-dark-background_613910-15034.jpg?_wi=1"
       imageAlt="professional portrait luxury studio"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
@@ -201,7 +201,7 @@ export default function LandingPage() {
           quote: "Professionalism at its finest, with unparalleled attention to detail.",
           name: "Marcus L.",
           role: "CEO",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-businessman-dark-background_613910-15034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-handsome-smiling-stylish-businessman-dark-background_613910-15034.jpg?_wi=2",
           imageAlt: "luxury dark background gold accents",
         },
         {
@@ -210,7 +210,7 @@ export default function LandingPage() {
           quote: "A masterclass in modern, luxury web design and strategy.",
           name: "Elena R.",
           role: "Founder",
-          imageSrc: "http://img.b2bpic.net/free-psd/luxury-men-s-fashion-landing-page_23-2150827174.jpg",
+          imageSrc: "http://img.b2bpic.net/free-psd/luxury-men-s-fashion-landing-page_23-2150827174.jpg?_wi=1",
           imageAlt: "luxury dark background gold accents",
         },
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
           quote: "Seamless collaboration from start to finish.",
           name: "David K.",
           role: "Brand Manager",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-desk-dark-concept-with-copy-space_23-2148459511.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-desk-dark-concept-with-copy-space_23-2148459511.jpg?_wi=1",
           imageAlt: "luxury dark background gold accents",
         },
         {
@@ -228,7 +228,7 @@ export default function LandingPage() {
           quote: "The results significantly exceeded our market growth targets.",
           name: "Chloe B.",
           role: "CMO",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736744.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-robotic-vacuum-cleaner-flat-surface_23-2151736744.jpg?_wi=1",
           imageAlt: "luxury dark background gold accents",
         },
       ]}
